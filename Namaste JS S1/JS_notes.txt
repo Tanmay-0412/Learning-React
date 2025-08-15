@@ -1,0 +1,7 @@
+Namaste Javascript 
+Everything in Javascript happens inside a Execution context.
+Execution context consists of Memory Component and Code Component
+Memory is allocated to variables and function before running/executing the code and then the code is executed line by line.
+
+
+ 
