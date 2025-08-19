@@ -1,3 +1,7 @@
+import React from "react"
+import ReactDOM from "react-dom/client"
+import { createRoot } from "react-dom/client"; 
+
 {/* <div id="parent">
 <div id="child">
     <h1></h1>
@@ -11,7 +15,7 @@ head.innerHTML =" Hello World from JS !!"
 const parent = React.createElement("div",
     {id:'parent'}, 
     [ React.createElement("div",{id:"child"}, 
-        [ React.createElement("h1",{},"Im a H1 tag"),React.createElement("h2",{},"Im a H2 tag") ]),
+        [ React.createElement("h1",{},"This is Namaste React 🚀"),React.createElement("h2",{},"Im a H2 tag") ]),
     React.createElement("div2",{id:"child"}, 
     [ React.createElement("h1",{},"Im a H1 tag"),React.createElement("h2",{},"Im a H2 tag") ])
     ])
